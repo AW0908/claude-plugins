@@ -1,0 +1,1 @@
+{"name":"deploy-to-vercel","version":"4.0.0","description":"Bringt Websites online auf Vercel – standardmäßig als Vorschau, Produktion nur auf ausdrücklichen Wunsch.","author":{"name":"Vercel (Original), verpackt von AW0908"},"homepage":"https://github.com/vercel-labs/agent-skills","license":"MIT"}

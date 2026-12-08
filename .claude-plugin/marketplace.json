@@ -55,6 +55,34 @@
       "description": "SwiftUI-Experte: State, Views, Performance, Liquid Glass.",
       "version": "5.3.0",
       "category": "development"
+    },
+    {
+      "name": "react-best-practices",
+      "source": "./plugins/react-best-practices",
+      "description": "Vercels Performance-Regeln für React/Next.js.",
+      "version": "1.0.0",
+      "category": "development"
+    },
+    {
+      "name": "shadcn",
+      "source": "./plugins/shadcn",
+      "description": "Offizieller shadcn/ui-Skill für Komponenten und Designsysteme (CAUTION).",
+      "version": "1.0.0",
+      "category": "design"
+    },
+    {
+      "name": "seo-und-texte",
+      "source": "./plugins/seo-und-texte",
+      "description": "SEO-Audit, JSON-LD, KI-Suche und Website-Texte.",
+      "version": "1.0.0",
+      "category": "marketing"
+    },
+    {
+      "name": "deploy-to-vercel",
+      "source": "./plugins/deploy-to-vercel",
+      "description": "Website auf Vercel veröffentlichen (CAUTION).",
+      "version": "4.0.0",
+      "category": "development"
     }
   ]
 }
