@@ -1,0 +1,9 @@
+{
+  "name": "skill-inspector",
+  "version": "1.0.0",
+  "description": "Prüft KI-Agenten-Skills vor der Installation auf Sicherheitsrisiken (NVIDIA SkillSpector + semantische Quellcode-Prüfung).",
+  "author": { "name": "NVIDIA (Original), verpackt von AW0908" },
+  "homepage": "https://github.com/NVIDIA/skillspector",
+  "license": "Apache-2.0",
+  "keywords": ["security", "skills", "nvidia", "skillspector"]
+}

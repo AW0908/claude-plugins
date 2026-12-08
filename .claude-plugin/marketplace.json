@@ -1,6 +1,18 @@
 {
   "name": "aw0908-plugins",
-  "owner": { "name": "AW0908" },
-  "metadata": { "description": "Eigene Claude-Plugins von AW0908" },
-  "plugins": []
+  "owner": {
+    "name": "AW0908"
+  },
+  "metadata": {
+    "description": "Eigene Claude-Plugins von AW0908"
+  },
+  "plugins": [
+    {
+      "name": "skill-inspector",
+      "source": "./plugins/skill-inspector",
+      "description": "Prüft KI-Agenten-Skills vor der Installation auf Sicherheitsrisiken (NVIDIA SkillSpector).",
+      "version": "1.0.0",
+      "category": "security"
+    }
+  ]
 }
