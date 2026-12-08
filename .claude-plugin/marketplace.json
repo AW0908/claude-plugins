@@ -27,6 +27,34 @@
       "description": "Design-Wissensdatenbank: Stile, Paletten, Schriften, UX-Regeln.",
       "version": "1.0.0",
       "category": "design"
+    },
+    {
+      "name": "impeccable",
+      "source": "./plugins/impeccable",
+      "description": "Design-Sprache gegen KI-Einheitslook: 24 Befehle wie audit, critique, polish (Hooks + Engine, CAUTION).",
+      "version": "4.13.1",
+      "category": "design"
+    },
+    {
+      "name": "taste-skill",
+      "source": "./plugins/taste-skill",
+      "description": "Baut Firmen-Websites mit eigenem Stil und prüft sie im Browser (CAUTION).",
+      "version": "2.5.1",
+      "category": "design"
+    },
+    {
+      "name": "apple-design",
+      "source": "./plugins/apple-design",
+      "description": "Design-Review nach Apples Human Interface Guidelines.",
+      "version": "1.0.0",
+      "category": "design"
+    },
+    {
+      "name": "swiftui-expert",
+      "source": "./plugins/swiftui-expert",
+      "description": "SwiftUI-Experte: State, Views, Performance, Liquid Glass.",
+      "version": "5.3.0",
+      "category": "development"
     }
   ]
 }
