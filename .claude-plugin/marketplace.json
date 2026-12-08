@@ -13,6 +13,20 @@
       "description": "Prüft KI-Agenten-Skills vor der Installation auf Sicherheitsrisiken (NVIDIA SkillSpector).",
       "version": "1.0.0",
       "category": "security"
+    },
+    {
+      "name": "web-design-guidelines",
+      "source": "./plugins/web-design-guidelines",
+      "description": "Prüft UI-Code gegen Vercels Web Interface Guidelines.",
+      "version": "1.1.0",
+      "category": "design"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "./plugins/ui-ux-pro-max",
+      "description": "Design-Wissensdatenbank: Stile, Paletten, Schriften, UX-Regeln.",
+      "version": "1.0.0",
+      "category": "design"
     }
   ]
 }
